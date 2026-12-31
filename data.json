@@ -1,0 +1,8 @@
+{
+  "goal_monthly_cny": 1000,
+  "income_month_cny": 0,
+  "items": [
+    {"deadline": "2027-01-04T23:59:00+08:00", "name": "Creator challenge thread", "next": "Check views; keep post public", "platform": "Superteam Earn", "prize": "1000 USDC, 30 winners", "status": "submitted"},
+    {"deadline": "2027-01-20T23:59:00+08:00", "name": "Automation workflow service", "next": "Reply to inquiries; start only after escrow", "platform": "ugig", "prize": "$59 listing", "status": "listed", "docs_library": "n8n", "docs_query": "build an n8n workflow with a webhook trigger that sends an email alert"}
+  ]
+}
